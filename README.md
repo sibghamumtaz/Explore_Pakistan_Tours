@@ -32,7 +32,7 @@ and view available tour packages in Pakistan.
 - Tour packages with prices
 - Booking form
 - Dynamic booking price calculation based on destination and number of travellers
-- Contact form validation
+- Contact form validation for name,email and message fields
 - FAQ accordion
 - Responsive design for mobile devices
 ## How to Run
