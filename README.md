@@ -14,3 +14,34 @@ travel destinations across Pakistan.
 - About Us Page
 - Responsive Website Styling
 - Tourism Destination Images
+
+## Project Overview
+Explore Pakistan Tours is a responsive tourism website
+designed to help users explore tourist destinations
+and view available tour packages in Pakistan.
+
+## Website Pages
+- Home
+- About
+- Packages
+- Booking
+- Contact
+
+## Key Features
+- Responsive navigation bar
+- Tour packages with prices
+- Booking form
+- Automatic booking price calculator
+- Contact form validation
+- FAQ accordion
+- Responsive design for mobile devices
+
+## How to Run
+1. Download or clone the repository.
+2. Open the project folder in VS Code.
+3. Open index.html using Live Server.
+
+## Project Team
+- Sibgha Mumtaz
+- Aleena Kazmi
+- Minahal Fatima
