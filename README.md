@@ -44,3 +44,8 @@ and view available tour packages in Pakistan.
 - Sibgha Mumtaz
 - Aleena Kazmi
 - Minahal Fatima
+
+## Project Scope
+The booking and contact forms demonstrate front-end functionality.
+They do not store submitted information in a database or send it
+to a server.
