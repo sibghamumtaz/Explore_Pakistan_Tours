@@ -1,0 +1,247 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+
+/* General Styling */
+
+:root {
+    --primary: #12345A;
+    --secondary: #219EBC;
+    --accent: #8ECAE6;
+    --background: #F4F8FC;
+    --white: #FFFFFF;
+    --text: #263445;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: var(--background);
+    color: var(--text);
+}
+
+
+/* Navbar */
+
+.navbar {
+    background-color: var(--primary);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: white;
+    font-weight: 700;
+}
+
+    .navbar-brand:hover {
+        color: var(--accent);
+    }
+
+.nav-link {
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+    .nav-link:hover,
+    .nav-link.active {
+        color: var(--secondary);
+    }
+
+
+/* Headings */
+
+h1, h2, h3, h4, h5 {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+
+/* Buttons */
+
+.btn-custom {
+    background-color: var(--primary);
+    color: white;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-weight: 500;
+    border: none;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+    .btn-custom:hover {
+        background-color: var(--secondary);
+        color: white;
+    }
+
+
+/* Home Page Hero Section */
+
+.hero-section {
+    padding: 60px 0;
+}
+
+    .hero-section h1 {
+        font-size: 48px;
+        line-height: 1.3;
+        margin-bottom: 20px;
+    }
+
+    .hero-section p {
+        font-size: 18px;
+        line-height: 1.8;
+    }
+
+.hero-image {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+/* Introduction Section */
+
+.intro-section {
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+
+/* Section Spacing */
+
+section {
+    padding: 45px 0;
+}
+
+
+/* Destination and Tour Cards */
+
+.card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+    transition: transform 0.3s ease;
+    height: 100%;
+}
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    /* Equal image sizes in all cards */
+
+    .card-img-top,
+    .card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        display: block;
+    }
+
+.card-title {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.card-body {
+    padding: 22px;
+}
+
+
+/* About Page */
+
+.about-image {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-feature-image {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* Mission and Vision / Values */
+
+.value-card {
+    border-top: 4px solid var(--secondary);
+}
+
+    .value-card .card-body {
+        padding: 30px;
+    }
+
+
+/* Footer */
+
+.site-footer {
+    background-color: var(--primary);
+    color: white;
+    padding: 30px 0;
+    margin-top: 40px;
+}
+
+    .site-footer h5 {
+        color: white;
+    }
+
+    .site-footer p {
+        color: white;
+    }
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .hero-section {
+        padding: 35px 0;
+    }
+
+        .hero-section h1 {
+            font-size: 32px;
+        }
+
+    .hero-image {
+        height: 280px;
+        margin-top: 20px;
+    }
+
+    .about-image {
+        height: 280px;
+    }
+
+    .about-feature-image {
+        max-height: 280px;
+    }
+
+    .card {
+        margin-bottom: 15px;
+    }
+
+    .intro-section {
+        padding: 25px;
+    }
+}
