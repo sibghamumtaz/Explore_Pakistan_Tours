@@ -31,11 +31,10 @@ and view available tour packages in Pakistan.
 - Responsive navigation bar
 - Tour packages with prices
 - Booking form
-- Automatic booking price calculator
+- Dynamic booking price calculation based on destination and number of travellers
 - Contact form validation
 - FAQ accordion
 - Responsive design for mobile devices
-
 ## How to Run
 1. Download or clone the repository.
 2. Open the project folder in VS Code.
