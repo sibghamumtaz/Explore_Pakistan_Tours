@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Your Tour | Explore Pakistan</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Common CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            Explore Pakistan
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="services.html">Packages</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page"
+                        href="booking.html">Booking</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+    <main>
+
+    <!-- Booking page introduction -->
+    <section class="container text-center my-5">
+
+        <h1>Book Your Dream Tour</h1>
+
+        <p>
+            Plan your next adventure with Explore Pakistan Tours.
+            Choose your favourite destination and complete the
+            booking form below to get started.
+        </p>
+
+    </section>
+    <!-- Booking form section -->
+<section class="container mb-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-lg-8">
+
+            <div class="card shadow-sm p-4">
+
+                <h2 class="text-center mb-4">
+                    Tour Booking Form
+                </h2>
+
+                <form id="bookingForm">
+
+    <!-- Destination selection -->
+    <div class="mb-3">
+
+        <label for="destination" class="form-label">
+            Select Your Destination
+        </label>
+
+        <select class="form-select" id="destination" required>
+
+            <option value="">Choose a destination</option>
+            <option value="25000">Hunza Valley</option>
+            <option value="30000">Skardu</option>
+            <option value="18000">Swat Valley</option>
+            <option value="15000">Murree</option>
+            <option value="20000">Naran Kaghan</option>
+            <option value="22000">Neelum Valley</option>
+
+        </select>
+
+    </div>
+<!-- Traveller name -->
+<div class="mb-3">
+
+    <label for="travellerName" class="form-label">
+        Full Name
+    </label>
+
+    <input type="text"
+        class="form-control"
+        id="travellerName"
+        placeholder="Enter your full name"
+        required>
+
+</div>
+<!-- Traveller email -->
+<div class="mb-3">
+
+    <label for="travellerEmail" class="form-label">
+        Email Address
+    </label>
+
+    <input type="email"
+        class="form-control"
+        id="travellerEmail"
+        placeholder="Enter your email address"
+        required>
+
+</div>
+<!-- Traveller phone number -->
+<div class="mb-3">
+
+    <label for="travellerPhone" class="form-label">
+        Phone Number
+    </label>
+
+    <input type="tel"
+        class="form-control"
+        id="travellerPhone"
+        placeholder="Enter your phone number"
+        required>
+
+</div>
+<!-- Travel date -->
+<div class="mb-3">
+
+    <label for="travelDate" class="form-label">
+        Preferred Travel Date
+    </label>
+
+    <input type="date"
+        class="form-control"
+        id="travelDate"
+        required>
+
+</div>
+<!-- Number of travellers -->
+<div class="mb-3">
+
+    <label for="travellers" class="form-label">
+        Number of Travellers
+    </label>
+
+    <input type="number"
+        class="form-control"
+        id="travellers"
+        min="1"
+        max="20"
+        value="1"
+        required>
+
+</div>
+<!-- Estimated booking price -->
+<div class="mb-4 p-3 rounded"
+    style="background-color: #F4F8FC;">
+
+    <h5>Estimated Tour Price</h5>
+
+    <h3 id="estimatedPrice">
+        PKR 0
+    </h3>
+
+    <p class="mb-0">
+        Final price may vary depending on travel arrangements.
+    </p>
+
+</div>
+<!-- Booking submit button -->
+<div class="text-center">
+
+    <button type="submit" class="btn btn-primary">
+        Confirm Booking
+    </button>
+
+</div>
+<!-- Booking confirmation message -->
+<div id="bookingMessage" class="mt-3 text-center"></div>
+</form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+    <!-- Website Footer -->
+<footer class="text-white text-center py-4">
+
+    <div class="container">
+
+        <h5>Explore Pakistan Tours</h5>
+
+        <p>Discover the beauty of Pakistan with us.</p>
+
+        <p class="mb-0">
+            &copy; <span id="currentYear"></span>
+            Explore Pakistan Tours. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Common JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

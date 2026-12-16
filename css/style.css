@@ -1,0 +1,205 @@
+/* Website colour theme */
+:root {
+    --primary-color: #12345A;
+    --secondary-color: #219EBC;
+    --accent-color: #8ECAE6;
+    --background-color: #F4F8FC;
+    --text-color: #263445;
+}
+
+/* General website styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+}
+
+/* Main headings */
+h1, h2, h3, h4, h5 {
+    color: var(--primary-color);
+}
+
+/* Paragraph styling */
+p {
+    line-height: 1.7;
+}
+/* Navigation bar styling */
+.navbar {
+    background-color: var(--primary-color) !important;
+    padding: 15px 0;
+}
+
+/* Website brand name */
+.navbar-brand {
+    color: white !important;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* Navigation links */
+.navbar .nav-link {
+    color: white !important;
+    font-weight: 500;
+    margin-left: 12px;
+    transition: color 0.3s ease;
+}
+
+/* Hover effect */
+.navbar .nav-link:hover {
+    color: var(--accent-color) !important;
+}
+
+/* Active page link */
+.navbar .nav-link.active {
+    color: var(--accent-color) !important;
+    font-weight: 700;
+}
+/* Destination card styling */
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #FFFFFF;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card hover effect */
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Destination images */
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Card headings */
+.card-title {
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+/* Card descriptions */
+.card-text {
+    color: var(--text-color);
+    font-size: 14px;
+}
+
+/* Package prices */
+.card-body h6 {
+    color: var(--secondary-color);
+    font-weight: 700;
+    margin: 15px 0;
+}
+/* Button styling */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: white;
+    padding: 9px 20px;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Button hover effect */
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    color: white;
+}
+
+/* Button focus styling */
+.btn-primary:focus {
+    box-shadow: 0 0 0 0.2rem rgba(33, 158, 188, 0.25);
+}
+/* Tour inclusions section */
+.list-group {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Individual list items */
+.list-group-item {
+    padding: 14px 18px;
+    color: var(--text-color);
+    border-color: #E1EAF2;
+    background-color: #FFFFFF;
+}
+
+/* List item hover effect */
+.list-group-item:hover {
+    background-color: var(--background-color);
+}
+/* Price comparison table */
+.table {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Table headings */
+.table thead th {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 14px;
+}
+
+/* Table cells */
+.table tbody td {
+    padding: 12px;
+    color: var(--text-color);
+    vertical-align: middle;
+}
+
+/* Table row hover effect */
+.table tbody tr:hover {
+    background-color: var(--accent-color);
+}
+/* Footer styling */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    margin-top: 40px;
+}
+
+/* Footer heading */
+footer h5 {
+    color: white;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+/* Footer paragraph */
+footer p {
+    color: #E1EAF2;
+    margin-bottom: 8px;
+}
+/* Responsive styling for mobile devices */
+@media (max-width: 768px) {
+
+    .card-img-top {
+        height: 200px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .navbar-brand {
+        font-size: 19px;
+    }
+
+    footer {
+        padding: 20px 10px;
+    }
+
+}
